@@ -1,0 +1,112 @@
+.signup-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F7F8F9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 375px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.signup-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.radio-group {
+  margin-bottom: 24px;
+}
+
+.radio-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-option input[type="radio"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #6C25FF;
+}
+
+.radio-option label {
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+.signup-form button {
+  margin-top: 12px;
+}
+
+@media (max-width: 375px) {
+  .signup-card {
+    padding: 20px;
+  }
+
+  .signup-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .radio-options {
+    gap: 16px;
+  }
+
+  .radio-option input[type="radio"] {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (min-width: 376px) and (max-width: 768px) {
+  .signup-card {
+    max-width: 90%;
+    padding: 28px;
+  }
+
+  .signup-title {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 769px) {
+  .signup-card {
+    max-width: 400px;
+    padding: 32px;
+  }
+
+  .signup-title {
+    font-size: 24px;
+  }
+}
